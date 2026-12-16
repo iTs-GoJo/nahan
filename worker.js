@@ -552,9 +552,8 @@ export default {
 
             return new Response(null, { status: 404 });
         } catch (err) {
-    console.error("[NAHAN HTTP ERROR]", err);
-    return new Response(null, { status: 404 });
-}
+            console.error("[NAHAN HTTP ERROR]", err);
+            return new Response(null, { status: 404 });
         } finally {
             state.INFLIGHT_HTTP = Math.max(0, state.INFLIGHT_HTTP - 1);
         }
@@ -567,6 +566,7 @@ export default {
                 // Background update task trigger
             }
         } catch (e) {
-    console.error("[NAHAN SCHEDULED ERROR]", e);
-},
+            console.error("[NAHAN SCHEDULED ERROR]", e);
+        }
+    },
 };
