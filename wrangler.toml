@@ -13,3 +13,7 @@ database_id = "82dff4c1-e11d-4b5c-84e9-839d0799d26b"
 [vars]
 # DASHBOARD_URL = "https://raw.githubusercontent.com/itsyebekhe/nahan/main/dashboard.html"
 # SUBSCRIPTION_URL = "https://raw.githubusercontent.com/itsyebekhe/nahan/main/subscription.html"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
