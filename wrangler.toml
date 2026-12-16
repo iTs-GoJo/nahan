@@ -6,8 +6,8 @@ compatibility_flags = ["nodejs_compat"]
 # D1 Database binding for persistent configuration, users, usage tracking, and relay health
 [[d1_databases]]
 binding = "IOT_DB"
-database_name = "db"
-database_id = "82dff4c1-e11d-4b5c-84e9-839d0799d26b"
+database_name = "iot_db"
+database_id = "b25c6f97-03b8-4a5d-b150-ed9d2ec3ff7"
 
 # Optional environment variables
 [vars]
