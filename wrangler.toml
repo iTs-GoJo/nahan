@@ -17,3 +17,18 @@ database_id = "82dff4c1-e11d-4b5c-84e9-839d0799d26b"
 [observability]
 enabled = true
 head_sampling_rate = 1
+redact_query_string = false
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
+persist = true
+
+[observability.issue_detection]
+enabled = true
